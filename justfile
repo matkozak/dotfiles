@@ -7,6 +7,7 @@ packages := replace(trim('''
     git
     mise
     nvim
+    R
     rex
     tmux
     zed
