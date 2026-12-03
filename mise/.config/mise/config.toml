@@ -4,7 +4,7 @@ node = "lts"
 lua-language-server = "latest"
 pnpm = "latest"
 prettier = "latest"
-rust = "stable"
+rust = { version = "stable", components = "rust-analyzer" }
 stylua = "latest"
 "pypi:pyright" = "latest"
 "pypi:ruff" = "latest"
