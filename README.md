@@ -20,7 +20,6 @@ preferences. Log out and back in afterwards.
 - `just hostname <name>` to name the machine and pin its hostname
 - System Settings that aren't scripted: input sources, keyboard shortcuts and
   modifier keys (see the end of `just macos`), menu bar items
-- Not in Homebrew: Rex beta, Things (App Store)
 - Sign in: Tailscale, `gh auth login`, Claude, Codex, Zotero sync
 
 ### Optional
