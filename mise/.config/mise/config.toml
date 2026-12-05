@@ -10,6 +10,7 @@ stylua = "latest"
 "pypi:ruff" = "latest"
 
 # Homebrew provides these on macOS (see macos/Brewfile)
+antigravity-cli = { version = "latest", os = ["linux"] }
 bat = { version = "latest", os = ["linux"] }
 codex = { version = "latest", os = ["linux"] }
 fd = { version = "latest", os = ["linux"] }
